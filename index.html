@@ -603,6 +603,71 @@
             </p>
           </div>
         </div>
+
+        <!-- Foto 6: Reseñas (con carrusel de 2 fotos) -->
+        <div class="editorial-card gallery-item group rounded-2xl bg-white border border-lavender-soft/80 overflow-hidden cursor-pointer"
+             data-title="06 · Reseñas — Calificaciones destacadas"
+             data-desc="De los que cumplen con los requisitos, este alojamiento está entre el 10% de los mejores de todo el mundo."
+             data-img="images/galeria-airbnb-1.jpg">
+          <div class="relative aspect-[16/10] bg-lavender-light overflow-hidden mini-carousel" data-current="0">
+            <!-- Slide 1 -->
+            <div class="carousel-slide w-full h-full flex items-center justify-center">
+              <img
+                src="images/galeria-airbnb-1.jpg"
+                alt="Reseñas de nuestros huéspedes"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="hidden w-full h-full items-center justify-center p-6 text-center text-xs text-charcoal/70 bg-lavender-light">
+                Imagen 1 en <strong class="mx-1 font-medium text-charcoal">images/galeria-airbnb-1.jpg</strong>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide hidden w-full h-full flex items-center justify-center">
+              <img
+                src="images/galeria-airbnb-2.jpg"
+                alt="Opiniones de huéspedes sobre su estadía"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="hidden w-full h-full items-center justify-center p-6 text-center text-xs text-charcoal/70 bg-lavender-light">
+                Imagen 2 en <strong class="mx-1 font-medium text-charcoal">images/galeria-airbnb-2.jpg</strong>
+              </div>
+            </div>
+
+            <span class="absolute top-3 left-3 z-10 px-3 py-1 rounded-full bg-[#EAE4F2] border border-[#C9BDD8] text-[11px] font-medium text-[#23202A]">
+              06 · Reseñas
+            </span>
+
+            <!-- Botones deslizar -->
+            <button type="button" aria-label="Foto anterior"
+                    class="carousel-prev absolute left-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-charcoal shadow-md flex items-center justify-center transition-all cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button type="button" aria-label="Foto siguiente"
+                    class="carousel-next absolute right-3 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-charcoal shadow-md flex items-center justify-center transition-all cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <!-- Indicadores (puntos) -->
+            <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-charcoal/40 backdrop-blur-sm">
+              <span class="carousel-dot w-2 h-2 rounded-full bg-white transition-all"></span>
+              <span class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/50 transition-all"></span>
+            </div>
+          </div>
+
+          <div class="p-6">
+            <h3 class="font-cardo text-xl text-charcoal mb-1.5">Reseñas de nuestros huéspedes</h3>
+            <p class="text-sm text-charcoal/70 font-light leading-relaxed">
+              De los que cumplen con los requisitos, este alojamiento está entre el 10% de los mejores de todo el mundo.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -787,7 +852,7 @@
             </p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:col-span-1 gap-3.5">
             <div class="rounded-2xl bg-lavender-light/65 border border-lavender-soft p-4 flex items-center gap-4">
               <div class="w-10 h-10 rounded-xl bg-white border border-lavender-soft flex items-center justify-center text-lavender shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
@@ -906,7 +971,10 @@
               <div class="pt-3 border-t border-lavender-soft/80">
                 <p class="text-[11px] uppercase tracking-wider text-lavender font-medium mb-2.5">Seguinos y enterate de novedades</p>
                 <div class="flex items-center gap-3">
-                  <a href="#contacto" aria-label="Instagram de Casa Lavanda"
+                  <a href="https://www.instagram.com/casa_lavanda_tilcara/"
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     aria-label="Instagram de Casa Lavanda"
                      class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-lavender-soft text-xs font-medium text-charcoal hover:bg-lavender hover:text-white transition-colors">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                       <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -915,7 +983,10 @@
                     </svg>
                     <span>Instagram</span>
                   </a>
-                  <a href="#contacto" aria-label="Facebook de Casa Lavanda"
+                  <a href="https://www.facebook.com/CasaLavandaTilcara/"
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     aria-label="Facebook de Casa Lavanda"
                      class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-lavender-soft text-xs font-medium text-charcoal hover:bg-lavender hover:text-white transition-colors">
                     <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
@@ -1033,8 +1104,22 @@
         <span class="mx-2 text-lavender">·</span>
         <span>Loft con balcón en Tilcara, Jujuy, Argentina</span>
       </div>
-      <div>
+      <div class="flex flex-wrap items-center justify-center gap-4">
         <span>Encargada de reservas: Belen · WhatsApp +54 9 388 682-3922</span>
+        <div class="flex items-center gap-3 text-lavender">
+          <a href="https://www.instagram.com/casa_lavanda_tilcara/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-lavender-deep transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/CasaLavandaTilcara/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-lavender-deep transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+        </div>
       </div>
     </div>
   </footer>
